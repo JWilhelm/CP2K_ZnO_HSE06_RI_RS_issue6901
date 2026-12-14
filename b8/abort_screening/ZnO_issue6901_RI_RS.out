@@ -1,0 +1,612 @@
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task  0  0 [1329956]: mask |BBBBBBBB|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------||||--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task  1  1 [1329957]: mask |--------|--------|--------|--------|--------|--------|--------|--------|--------|BBBBBBBB|--------|--------||||--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task  2  2 [1329958]: mask |--------|--------|--------|BBBBBBBB|--------|--------|--------|--------|--------|--------|--------|--------||||--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task  3  3 [1329959]: mask |--------|--------|--------|--------|--------|--------|BBBBBBBB|--------|--------|--------|--------|--------||||--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task  4  4 [1329960]: mask |--------|BBBBBBBB|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------||||--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task  5  5 [1329961]: mask |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|BBBBBBBB|--------||||--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task  6  6 [1329962]: mask |--------|--------|--------|--------|BBBBBBBB|--------|--------|--------|--------|--------|--------|--------||||--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task  7  7 [1329963]: mask |--------|--------|--------|--------|--------|--------|--------|BBBBBBBB|--------|--------|--------|--------||||--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task  8  8 [1329964]: mask |--------|--------|BBBBBBBB|--------|--------|--------|--------|--------|--------|--------|--------|--------||||--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task  9  9 [1329965]: mask |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|BBBBBBBB||||--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task 10 10 [1329966]: mask |--------|--------|--------|--------|--------|BBBBBBBB|--------|--------|--------|--------|--------|--------||||--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task 11 11 [1329967]: mask |--------|--------|--------|--------|--------|--------|--------|--------|BBBBBBBB|--------|--------|--------||||--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task 12 12 [1329968]: mask |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------||||BBBBBBBB|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task 13 13 [1329969]: mask |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------||||--------|--------|--------|--------|--------|--------|--------|--------|--------|BBBBBBBB|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task 14 14 [1329970]: mask |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------||||--------|--------|--------|BBBBBBBB|--------|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task 15 15 [1329971]: mask |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------||||--------|--------|--------|--------|--------|--------|BBBBBBBB|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task 16 16 [1329972]: mask |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------||||--------|BBBBBBBB|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task 17 17 [1329973]: mask |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------||||--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|BBBBBBBB|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task 18 18 [1329974]: mask |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------||||--------|--------|--------|--------|BBBBBBBB|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task 19 19 [1329975]: mask |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------||||--------|--------|--------|--------|--------|--------|--------|BBBBBBBB|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task 20 20 [1329976]: mask |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------||||--------|--------|BBBBBBBB|--------|--------|--------|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task 21 21 [1329977]: mask |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------||||--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|BBBBBBBB| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task 22 22 [1329978]: mask |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------||||--------|--------|--------|--------|--------|BBBBBBBB|--------|--------|--------|--------|--------|--------| set
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - lcn1202, task 23 23 [1329979]: mask |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------||||--------|--------|--------|--------|--------|--------|--------|--------|BBBBBBBB|--------|--------|--------| set
+ DBCSR| CPU Multiplication driver                                           XSMM (U)
+ DBCSR| Multrec recursion limit                                              512 (U)
+ DBCSR| Multiplication stack size                                           1000 (D)
+ DBCSR| Maximum elements for images                                    UNLIMITED (U)
+ DBCSR| Multiplicative factor virtual images                                   1 (U)
+ DBCSR| Use multiplication densification                                       T (D)
+ DBCSR| Multiplication size stacks                                             3 (U)
+ DBCSR| Use memory pool for CPU allocation                                     F (U)
+ DBCSR| Number of 3D layers                                               SINGLE (U)
+ DBCSR| Use MPI memory allocation                                              F (U)
+ DBCSR| Use RMA algorithm                                                      F (U)
+ DBCSR| Use Communication thread                                               T (U)
+ DBCSR| Communication thread load                                             60 (D)
+ DBCSR| MPI: My process id                                                     0
+ DBCSR| MPI: Number of processes                                              24
+ DBCSR| OMP: Current number of threads                                         8
+ DBCSR| OMP: Max number of threads                                             8
+ DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
+
+
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-14 12:05:54.452
+ ***** ** ***  *** **   PROGRAM STARTED ON                               lcn1202
+ **    ****   ******    PROGRAM STARTED BY                              <user>
+ ***** **    ** ** **   PROGRAM PROCESS ID                               1329956
+  **** **  *******  **  PROGRAM STARTED IN <scratch>
+                                           /40_gw_p45_rirs_hartree_fock_kp/0115_
+                                           zno_issue6901/b8
+
+ CP2K| version string:                 CP2K version 2026.2 (Development Version)
+ CP2K| source code revision number:                                      unknown
+ CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
+ CP2K|            nblas libwignernj
+ CP2K| is freely available from                            https://www.cp2k.org/
+ CP2K| Program compiled at                                   2026-12-14 10:20:01
+ CP2K| Program compiled on                                                login1
+ CP2K| Program compiled with                                  GCC version 14.3.0
+ CP2K| Program compiled for                                               x86_64
+ CP2K| Program compiled in    <scratch>/40_gw_p45_ri
+ CP2K|                        rs_hartree_fock_kp/0000_build_A2/build_A2
+ CP2K| Program executable     <scratch>/40_gw_p45_ri
+ CP2K|                        rs_hartree_fock_kp/0000_build_A2/runtime_b8/cp2k.p
+ CP2K|                        smp
+ CP2K| Data directory path    <scratch>/40_gw_p45_ri
+ CP2K|                        rs_hartree_fock_kp/0000_build_A2/source_A2/data
+ CP2K| Input file name                                   ZnO_issue6901_RI_RS.inp
+
+ GLOBAL| Force Environment number                                              1
+ GLOBAL| Basis set file name                                    BASIS_MOLOPT_UZH
+ GLOBAL| Potential file name                                       POTENTIAL_UZH
+ GLOBAL| MM Potential file name                                     MM_POTENTIAL
+ GLOBAL| Coordinate file name                                      __STD_INPUT__
+ GLOBAL| Method name                                                        CP2K
+ GLOBAL| Project name                                        ZnO_issue6901_RI_RS
+ GLOBAL| Run type                                                         ENERGY
+ GLOBAL| FFT library                                                     DEFAULT
+ GLOBAL| Diagonalization library                                       ScaLAPACK
+ GLOBAL| Cholesky decomposition library                                ScaLAPACK
+ GLOBAL| DGEMM library                                                      BLAS
+ GLOBAL| Direct generalized diagonalization                            automatic
+ GLOBAL| Orthonormality check for eigenvectors                          DISABLED
+ GLOBAL| Matrix multiplication library                                 ScaLAPACK
+ GLOBAL| All-to-all communication in single precision                          F
+ GLOBAL| Grid backend                                                       AUTO
+ GLOBAL| Global print level                                                  LOW
+ GLOBAL| MPI I/O enabled                                                       T
+ GLOBAL| Total number of message passing processes                            24
+ GLOBAL| Number of distributed systems (nodes)                                 1
+ GLOBAL| Number of threads for this process                                    8
+ GLOBAL| This output is from process                                           0
+ GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                    default
+ GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
+
+ MEMORY| system memory details [Kb]
+ MEMORY|                        rank 0           min           max       average
+ MEMORY| MemTotal           1583779620    1583779620    1583779620    1583779620
+ MEMORY| MemFree            1548441180    1548441180    1548441180    1548441180
+ MEMORY| Buffers                158500        158500        158500        158500
+ MEMORY| Cached                5461220       5461220       5461220       5461220
+ MEMORY| Slab                  2027376       2027376       2027392       2027391
+ MEMORY| SReclaimable           712288        712288        712288        712288
+ MEMORY| MemLikelyFree      1544933528    1544933528    1544933528    1544933528
+
+ GLOBAL| FFT backend in use                                                 FFTW
+ GLOBAL| FFTW guru interface                                                   T
+
+ GENERATE|  Preliminary Number of Bonds generated:                             0
+ GENERATE|  Achieved consistency in connectivity generation.
+
+ *******************************************************************************
+ *******************************************************************************
+ **                                                                           **
+ **     #####                         ##              ##                      **
+ **    ##   ##            ##          ##              ##                      **
+ **   ##     ##                       ##            ######                    **
+ **   ##     ##  ##   ##  ##   #####  ##  ##   ####   ##    #####    #####    **
+ **   ##     ##  ##   ##  ##  ##      ## ##   ##      ##   ##   ##  ##   ##   **
+ **   ##  ## ##  ##   ##  ##  ##      ####     ###    ##   ######   ######    **
+ **    ##  ###   ##   ##  ##  ##      ## ##      ##   ##   ##       ##        **
+ **     #######   #####   ##   #####  ##  ##  ####    ##    #####   ##        **
+ **           ##                                                    ##        **
+ **                                                                           **
+ **                                                ... make the atoms dance   **
+ **                                                                           **
+ **            Copyright (C) by CP2K developers group (2000-2026)             **
+ **                      J. Chem. Phys. 152, 194103 (2020)                    **
+ **                                                                           **
+ *******************************************************************************
+
+
+ TOTAL NUMBERS AND MAXIMUM NUMBERS
+
+  Total number of            - Atomic kinds:                                   2
+                             - Atoms:                                          4
+                             - Shell sets:                                     4
+                             - Shells:                                        34
+                             - Primitive Cartesian functions:                 22
+                             - Cartesian basis functions:                    116
+                             - Spherical basis functions:                    102
+
+  Maximum angular momentum of- Orbital basis functions:                        3
+                             - Local part of the GTH pseudopotential:          2
+                             - Non-local part of the GTH pseudopotential:      4
+
+  AUX_FIT ADMM-Basis: 
+  Total number of            - Shell sets:                                     4
+                             - Shells:                                        24
+                             - Primitive Cartesian functions:                 22
+                             - Cartesian basis functions:                     88
+                             - Spherical basis functions:                     76
+                               Maximum angular momentum                        3
+
+
+ SCF PARAMETERS         Density guess:                                    ATOMIC
+                        --------------------------------------------------------
+                        max_scf:                                             128
+                        max_scf_history:                                       0
+                        max_diis:                                              4
+                        --------------------------------------------------------
+                        eps_scf:                                        1.00E-06
+                        eps_scf_history:                                0.00E+00
+                        eps_diis:                                       1.00E-01
+                        eps_eigval:                                     1.00E-05
+                        --------------------------------------------------------
+                        level_shift [a.u.]:                             0.000000
+                        SCF update method:                                MIXING
+                        added MOs                                         4    0
+                        --------------------------------------------------------
+                        Mixing method:                            BROYDEN_MIXING
+                                                charge density mixing in g-space
+                        --------------------------------------------------------
+                        No outer SCF
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/    DFT%XC%HF%SCREENING has no effect with DFT%XC%HF%RI_RS; remove it *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                         hfx_types.F:740 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 hfx_create
+            1 CP2K
+[2026-12-14T12:05:59.054] error: *** STEP 4882588.0 ON lcn1202 CANCELLED AT 2026-12-14T12:05:59 DUE to SIGNAL Killed ***
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: error: lcn1202: task 0: Exited with exit code 1
+srun: Terminating StepId=4882588.0
+srun: error: lcn1202: tasks 1-23: Killed
